@@ -1,0 +1,84 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "purchased_at": "1 Sept",
+      "buyer": {
+        "id": 1,
+        "name": "John Doe",
+        "username": "johndoe123",
+        "address": "123 Maple Street, Springfield",
+        "image": "https://images.unsplash.com/photo-1511367461989-f85a21fda167"
+      },
+      "product": {
+        "id": 1,
+        "name": "Wireless Mouse",
+        "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3"
+      }
+    },
+    {
+      "id": 2,
+      "purchased_at": "2 Sept",
+      "buyer": {
+        "id": 2,
+        "name": "Jane Smith",
+        "username": "janesmith456",
+        "address": "456 Oak Avenue, Metropolis",
+        "image": "https://images.unsplash.com/photo-1534528741775-53994a69daeb"
+      },
+      "product": {
+        "id": 2,
+        "name": "Bluetooth Headphones",
+        "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3"
+      }
+    },
+    {
+      "id": 3,
+      "purchased_at": "3 Sept",
+      "buyer": {
+        "id": 3,
+        "name": "Alice Johnson",
+        "username": "alicejohnson789",
+        "address": "789 Pine Lane, Gotham",
+        "image": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d"
+      },
+      "product": {
+        "id": 3,
+        "name": "Gaming Keyboard",
+        "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3"
+      }
+    },
+    {
+      "id": 4,
+      "purchased_at": "4 Sept",
+      "buyer": {
+        "id": 4,
+        "name": "Bob Brown",
+        "username": "bobbrown101",
+        "address": "101 Birch Road, Star City",
+        "image": "https://images.unsplash.com/photo-1517841905240-472988babdf9"
+      },
+      "product": {
+        "id": 4,
+        "name": "Smartwatch",
+        "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3"
+      }
+    },
+    {
+      "id": 5,
+      "purchased_at": "5 Sept",
+      "buyer": {
+        "id": 5,
+        "name": "Charlie Green",
+        "username": "charliegreen202",
+        "address": "202 Cedar Street, Central City",
+        "image": "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e"
+      },
+      "product": {
+        "id": 5,
+        "name": "Portable Charger",
+        "image": "https://images.unsplash.com/photo-1567427018141-0584cfcbf1b8"
+      }
+    }
+  ]
+}
